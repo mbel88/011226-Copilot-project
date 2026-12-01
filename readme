@@ -1,0 +1,56 @@
+# Microsoft Copilot Project Submission
+## Supply Chain Compliance and Risk Management
+
+**Prepared by:** Marie Belin  
+**Submission date:** 1 December 2026
+
+## 1. Project Overview
+This submission demonstrates the use of Microsoft Copilot across four connected supply chain compliance tasks: issue identification and prioritization; cross-functional meeting coordination and action planning; supply chain risk assessment; and stakeholder communication.
+
+The package contains the Copilot prompt library, generated outputs, supporting source files, and submission documentation.
+
+## 2. Submission Contents
+
+### 01_Prompt_Library
+- **Library_of_Copilot_Prompts.docx** - Documents all Copilot prompts used across Tasks 1-4, including each prompt's task name, purpose, full text, expected result, and deliverable mapping.
+
+### 02_Task_1_Outputs - Problem Identification and Action Prioritization
+- **Email Summary - Supply Chain Issues Review.docx** - Email summary generated from the supply chain compliance escalation.
+- **Supply Chain Issues Review.docx** - Structured review of the business problem, compliance risks, prioritized actions, and conclusion.
+
+### 03_Task_2_Outputs - Meeting Coordination and Action Planning
+- **Meeting Invite and Agenda - Supply Chain Issues Review.docx** - Cross-functional meeting invitation with a time-boxed agenda.
+- **Action Plan.docx** - Action plan organized by general strategies, immediate actions, short-term actions, and ongoing governance.
+
+### 04_Task_3_Outputs - Supply Chain Risk Assessment
+- **Supply Chain Risk Assessment Data.xlsx** - Formula-driven supply chain analysis covering delivery timelines, flagged-component performance, and supplier performance.
+- **Supply Chain Issue Analysis Report.docx** - Risk assessment report covering the executive summary, component overview, compliance implications, root-cause analysis, and mitigation strategies.
+
+### 05_Task_4_Outputs - Stakeholder Presentation
+- **Supply Chain Issue Compliance Report.pptx** - Stakeholder presentation with supply chain risk findings, data visualizations, mitigation actions, management decisions, next steps, and speaker notes.
+
+### 06_Supporting_Files
+- **Supply Chain Report.xlsx** - Original supply chain dataset.
+- **Immediate Attention Required - Critical Supply Chain Issues Impacting FDA Compliance.docx** - Source escalation email.
+- **Teams Meeting Transcript.docx** - Source transcript for Task 2.
+- **Action Plan - Planner Tasks.docx** - Planner-task source for the action plan.
+- **Supply Chain Issue Template.docx** - Template used for the Task 3 report.
+
+## 3. Task and Deliverable Overview
+1. **Task 1:** Analyze the escalation and summarize critical supply chain/compliance issues. Deliverables: Email Summary and Supply Chain Issues Review.
+2. **Task 2:** Coordinate the Supply Chain Issues Review meeting and translate decisions into actions. Deliverables: Meeting Invite and Agenda and Action Plan.
+3. **Task 3:** Analyze supply chain risk data and document mitigation recommendations. Deliverables: Supply Chain Risk Assessment Data and Supply Chain Issue Analysis Report.
+4. **Task 4:** Communicate findings and management actions. Deliverable: Supply Chain Issue Compliance Report presentation with speaker notes and data visualizations.
+
+## 4. How to Review the Submission
+1. Start with **01_Prompt_Library/Library_of_Copilot_Prompts.docx** to review the prompts and expected results.
+2. Review folders **02** through **05** in task order.
+3. For Task 3, inspect both the source data and analysis within **Supply Chain Risk Assessment Data.xlsx**.
+4. For Task 4, review the presentation slides together with the speaker notes.
+5. Use **06_Supporting_Files** to trace deliverables back to their source evidence.
+
+## 5. Submission Status
+The ZIP package contains the prompt library, task outputs, supporting files, README, and final checklist required for file-based submission.
+
+## 6. Public GitHub Repository Notice
+If the public GitHub submission method is used, place this README at the repository root. Before publication, review all files and remove or anonymize any confidential, proprietary, personal, regulated, or otherwise non-public information. Only material approved for public disclosure should be published.
